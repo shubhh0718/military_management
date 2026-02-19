@@ -4,14 +4,14 @@ A comprehensive menu-driven application for managing military weapons inventory 
 
 ## Features
 
-- ✅ Add new weapons to the inventory
-- ✅ Update existing weapon information
-- ✅ Delete weapons from the system
-- ✅ View all weapons in the database
-- ✅ Search weapons by name, type, or serial number
-- ✅ View weapons by status (Available, In Use, Maintenance, Retired)
-- ✅ View statistics and reports
-- ✅ Complete CRUD operations
+-  Add new weapons to the inventory
+-  Update existing weapon information
+-  Delete weapons from the system
+-  View all weapons in the database
+-  Search weapons by name, type, or serial number
+-  View weapons by status (Available, In Use, Maintenance, Retired)
+-  View statistics and reports
+-  Complete CRUD operations
 
 ## Prerequisites
 
@@ -198,7 +198,7 @@ The `schema.sql` file includes sample weapons data for testing:
 
 ## Security Notes
 
-⚠️ **Important:** This is a demonstration project. For production use:
+**Important:** This is a demonstration project. For production use:
 - Use connection pooling
 - Implement proper authentication and authorization
 - Use prepared statements (already implemented)
